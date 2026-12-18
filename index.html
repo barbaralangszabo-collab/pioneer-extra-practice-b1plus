@@ -2199,7 +2199,7 @@ database[8] = {
 };
 
 database[9] = {
-    t: "Module 9: Health", i: "heart-pulse", c: "u9",
+    t: "Module 9: Better safe than sorry", i: "heart-pulse", c: "u9",
     words: [
         {e:"balanced diet", m:"healthy mix of foods", d:"a diet with the right amounts of different kinds of food", h:"kiegyensúlyozott étrend", x:"A balanced diet includes fruit and vegetables.", q:"Eating a _____ keeps your body healthy."},
         {e:"crash diet", m:"very quick and strict diet", d:"a very strict diet to lose weight quickly", h:"villámdiéta, gyors fogyókúra", x:"Crash diets are bad for your health.", q:"Doctors warn that a _____ can be dangerous."},
@@ -2224,7 +2224,19 @@ database[9] = {
         {e:"inactivity", m:"not moving or exercising", d:"the state of not being active or doing exercise", h:"tétlenség, mozgásszegénység", x:"Inactivity is a cause of many health problems.", q:"Physical _____ is a serious problem among teenagers."},
         {e:"take precautions", a:["took precautions"], m:"do things to avoid danger", d:"to do things to prevent something bad from happening", h:"óvintézkedéseket tesz", x:"Take precautions against mosquito bites.", q:"You should _____ when you travel to hot countries."},
         {e:"come down with", a:["came down with"], m:"become ill with", d:"to become ill with a particular illness", h:"megbetegszik valamiben", x:"I think I'm coming down with a cold.", q:"Half the class _____ flu last week."},
-        {e:"cut out", m:"stop eating something completely", d:"to stop eating or doing something completely", h:"elhagy (pl. az étrendből)", x:"I've cut out sugar from my diet.", q:"My doctor told me to _____ fizzy drinks completely."}
+        {e:"cut out", m:"stop eating something completely", d:"to stop eating or doing something completely", h:"elhagy (pl. az étrendből)", x:"I've cut out sugar from my diet.", q:"My doctor told me to _____ fizzy drinks completely."},
+        {e:"ailment", a:["ailments"], m:"a minor illness", d:"an illness, usually not a very serious one", h:"(kisebb) betegség", x:"Fresh air helps with many small ailments.", q:"Garlic was used as a cure for many _____ in the past."},
+        {e:"lungs", m:"organs you breathe with", d:"the two organs in your chest that you use for breathing", h:"tüdő", x:"Smoking damages the lungs.", q:"Deep breathing exercises are good for your _____."},
+        {e:"kidneys", m:"organs that clean your blood", d:"the two organs that remove waste from your blood and produce urine", h:"vesék", x:"Drinking enough water keeps your kidneys healthy.", q:"Too much salt can damage your _____."},
+        {e:"joint", a:["joints"], m:"where two bones meet", d:"a place in your body where two bones are connected, e.g. the knee", h:"ízület", x:"Swimming is good for people with bad joints.", q:"Cycling is easier on your knee _____ than running."},
+        {e:"taste buds", m:"small parts on your tongue", d:"the small parts on your tongue that let you taste things", h:"ízlelőbimbók", x:"Our taste buds change as we get older.", q:"Spicy food can make your _____ burn."},
+        {e:"sneeze", m:"air comes out of your nose suddenly", d:"to suddenly blow air out of your nose and mouth, e.g. when you have a cold", h:"tüsszent", x:"The dust made me sneeze.", q:"Use a tissue when you cough or _____."},
+        {e:"disapprove", m:"think that something is bad", d:"to think that someone or something is bad or wrong", h:"helytelenít", x:"Many teachers disapprove of phones in class.", q:"My grandparents _____ of tattoos."},
+        {e:"misbehave", a:["misbehaved"], m:"behave badly", d:"to behave badly", h:"rosszul viselkedik", x:"The puppy misbehaves when it's bored.", q:"The twins _____ at the wedding and broke a glass."},
+        {e:"mislead", a:["misleading"], m:"make someone believe something false", d:"to make someone believe something that is not true", h:"félrevezet", x:"Some food labels mislead customers.", q:"The advert is _____ – the juice is mostly sugar."},
+        {e:"misjudge", a:["misjudged"], m:"form a wrong opinion", d:"to form a wrong opinion about someone or something", h:"rosszul ítél meg", x:"I misjudged him – he's actually very kind.", q:"The driver _____ the bend and drove off the road."},
+        {e:"insect repellent", m:"spray against mosquitoes", d:"a cream or spray that keeps insects away", h:"rovarriasztó", x:"Put on insect repellent before you go into the forest.", q:"The mosquitoes ate me alive – I should have used _____."},
+        {e:"come in handy", a:["came in handy"], m:"be useful", d:"to be useful at some time", h:"jól jön, hasznos", x:"Keep the box – it might come in handy.", q:"My torch really _____ when the lights went out."}
     ],
     phrasals: [
         { meaning: "to become ill with something", q: "I think I'm coming down _____ a cold.", opts: ["with", "by", "on", "of"], ans: "with" },
@@ -2236,7 +2248,13 @@ database[9] = {
         { meaning: "to experience something difficult", q: "He went _____ a lot of pain after the operation.", opts: ["through", "over", "by", "along"], ans: "through" },
         { meaning: "to cause a particular result", q: "Too much sugar can result _____ health problems.", opts: ["in", "to", "of", "with"], ans: "in" },
         { meaning: "containing a lot of something", q: "Crisps are very high _____ salt.", opts: ["in", "on", "of", "with"], ans: "in" },
-        { meaning: "to begin to suffer from an illness", q: "He went down _____ flu just before the exam.", opts: ["with", "by", "of", "from"], ans: "with" }
+        { meaning: "to begin to suffer from an illness", q: "He went down _____ flu just before the exam.", opts: ["with", "by", "of", "from"], ans: "with" },
+        { meaning: "to receive money or property when someone dies", q: "She came _____ a fortune when her uncle died.", opts: ["into", "up", "out", "around"], ans: "into" },
+        { meaning: "to face a problem", q: "The doctors came up _____ some unexpected problems.", opts: ["against", "with", "to", "for"], ans: "against" },
+        { meaning: "to be published or shown for the first time", q: "Her new book comes _____ next week.", opts: ["out", "up", "into", "by"], ans: "out" },
+        { meaning: "to check something carefully", q: "Let's go _____ your test results together.", opts: ["over", "off", "by", "ahead"], ans: "over" },
+        { meaning: "to match", q: "Does this tie go _____ my shirt?", opts: ["with", "along", "by", "off"], ans: "with" },
+        { meaning: "to accept a plan or idea", q: "We all went along _____ the doctor's advice.", opts: ["with", "to", "by", "on"], ans: "with" }
     ],
     grammarRules: [
         { title: "Zero & First Conditional", desc: "Zero (általános igazság): If + Present Simple, Present Simple. First (valós, lehetséges jövő): If + Present Simple, will/can/may + V1. Az if-mellékmondatban nem áll will!", ex: "If you heat ice, it melts. If you eat too much sugar, you'll put on weight." },
