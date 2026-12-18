@@ -2333,7 +2333,19 @@ database[10] = {
         {e:"venue", m:"place where an event happens", d:"the place where an event such as a concert or conference happens", h:"helyszín", x:"The venue for the wedding was a castle.", q:"We need a bigger _____ for the conference."},
         {e:"catering", m:"providing food at events", d:"the job of providing food and drinks at events", h:"vendéglátás, étkeztetés (rendezvényen)", x:"The catering at the party was excellent.", q:"Who is responsible for the _____ at the company dinner?"},
         {e:"sort out", a:["sorted out"], m:"solve a problem", d:"to deal with a problem successfully", h:"elintéz, megold", x:"The manager sorted out the problem quickly.", q:"Don't worry, the receptionist has _____ the problem with your key."},
-        {e:"count on", m:"depend on", d:"to depend on someone to help you", h:"számít valakire", x:"You can always count on me.", q:"You can _____ our staff to help you 24 hours a day."}
+        {e:"count on", m:"depend on", d:"to depend on someone to help you", h:"számít valakire", x:"You can always count on me.", q:"You can _____ our staff to help you 24 hours a day."},
+        {e:"belongings", m:"the things you own", d:"the things that you own and can carry with you", h:"holmi, személyes tárgyak", x:"Don't leave your belongings on the beach.", q:"Please check that you have all your _____ before you get off the bus."},
+        {e:"dormitory", m:"a big bedroom for many people", d:"a large room where several people sleep, e.g. in a hostel", h:"hálóterem", x:"The cheapest beds are in the dormitory.", q:"We slept in a ten-bed _____ at the hostel."},
+        {e:"key card", m:"a plastic card that opens a hotel room", d:"a plastic card used instead of a key to open a door", h:"(ajtónyitó) kulcskártya", x:"Put the key card in the slot to switch on the lights.", q:"My _____ stopped working, so I couldn't get into my room."},
+        {e:"bank statement", m:"a list of what you paid and received", d:"a document from the bank that shows the money going in and out of your account", h:"bankszámlakivonat", x:"I found a strange payment on my bank statement.", q:"Check your _____ every month to see where your money goes."},
+        {e:"debit card", m:"a card that takes money from your account", d:"a bank card that you use to pay with money from your own account", h:"bankkártya", x:"You can pay for the tickets with a debit card.", q:"I left my _____ at home, so I paid in cash."},
+        {e:"cash machine", m:"a machine that gives you money", d:"a machine in the street where you can take money out of your account", h:"bankautomata", x:"The cash machine kept my card!", q:"Is there a _____ near here? I need some money."},
+        {e:"team-building", m:"activities that help people work together", d:"activities that help a group of people trust each other and work well together", h:"csapatépítés", x:"Our class went on a team-building day in the forest.", q:"Escape rooms are popular _____ activities for companies."},
+        {e:"top-notch", m:"excellent", d:"of the highest quality", h:"első osztályú, csúcs", x:"The hotel offers top-notch service.", q:"The food at the wedding was _____ – everyone loved it."},
+        {e:"amenities", m:"useful services and facilities", d:"things in a place that make it comfortable, e.g. a pool or a gym", h:"szolgáltatások, felszereltség", x:"The campsite has good amenities.", q:"The new flat is close to shops, schools and other _____."},
+        {e:"considerable", m:"large, important", d:"large in size or amount", h:"jelentős, tekintélyes", x:"The trip cost a considerable amount of money.", q:"Planning the school ball took a _____ amount of time."},
+        {e:"attendee", a:["attendees"], m:"a person at an event", d:"someone who is present at a meeting, conference or event", h:"résztvevő", x:"The conference had 500 attendees.", q:"All _____ received a name badge at the entrance."},
+        {e:"shuttle service", m:"a bus that goes back and forth", d:"a bus or train that travels regularly between two places", h:"ingajárat", x:"The hotel runs a shuttle service to the beach.", q:"A free _____ takes guests from the airport to the hotel."}
     ],
     phrasals: [
         { meaning: "to complete a form with information", q: "Please fill _____ this registration form.", opts: ["in", "up", "on", "off"], ans: "in" },
@@ -2345,7 +2357,12 @@ database[10] = {
         { meaning: "to provide food and services for", q: "The restaurant can cater _____ up to 200 guests.", opts: ["for", "to", "with", "on"], ans: "for" },
         { meaning: "(phrase) immediately", q: "The manager came to help _____ once.", opts: ["at", "in", "on", "by"], ans: "at" },
         { meaning: "(phrase) not on purpose", q: "I took the wrong key _____ mistake.", opts: ["by", "on", "in", "with"], ans: "by" },
-        { meaning: "(phrase) the minimum amount", q: "You should arrive _____ least an hour before check-in closes.", opts: ["at", "in", "by", "on"], ans: "at" }
+        { meaning: "(phrase) the minimum amount", q: "You should arrive _____ least an hour before check-in closes.", opts: ["at", "in", "by", "on"], ans: "at" },
+        { meaning: "(phrase) by luck, without planning", q: "I met my old teacher _____ chance at the airport.", opts: ["by", "at", "in", "on"], ans: "by" },
+        { meaning: "(phrase) now, at the moment", q: "_____ present, the pool is closed for repairs.", opts: ["At", "By", "In", "On"], ans: "At" },
+        { meaning: "(phrase) when you ask for it", q: "Extra towels are available _____ request.", opts: ["upon", "under", "by", "at"], ans: "upon" },
+        { meaning: "to become less close to someone", q: "We were best friends, but we grew _____ at university.", opts: ["apart", "away", "aside", "out"], ans: "apart" },
+        { meaning: "(phrase) paying with a card", q: "Can I pay _____ credit card?", opts: ["by", "with a", "on", "in"], ans: "by" }
     ],
     grammarRules: [
         { title: "Causative: have / get something done", desc: "Have/get + tárgy + V3: valaki más végzi el nekünk a cselekvést (szolgáltatás). A 'get' kicsit informálisabb. Minden igeidőben használható: I'm having my hair cut. I had my car repaired.", ex: "We had our room cleaned. She gets her nails done every month." },
