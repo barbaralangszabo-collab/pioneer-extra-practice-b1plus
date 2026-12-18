@@ -1900,7 +1900,7 @@ database[5] = {
 };
 
 database[6] = {
-    t: "Module 6: Personality & family", i: "heart-handshake", c: "u6",
+    t: "Module 6: Private lives", i: "heart-handshake", c: "u6",
     words: [
         {e:"compassionate", m:"caring about others' suffering", d:"showing that you care about people who are suffering", h:"együttérző", x:"The nurse was kind and compassionate.", q:"A good doctor needs to be _____ towards patients."},
         {e:"reliable", m:"you can depend on them", d:"able to be trusted to do what is expected", h:"megbízható", x:"Tom is very reliable – he's never late.", q:"I need a _____ friend to look after my cat."},
@@ -1925,7 +1925,19 @@ database[6] = {
         {e:"break a record", a:["broke the record", "broke a record"], m:"do better than anyone before", d:"to do something better or faster than anyone before", h:"rekordot dönt", x:"The young swimmer broke a record at the championships.", q:"She ran so fast that she _____ for the 400 metres."},
         {e:"make fun of", a:["making fun of","made fun of"], m:"laugh at someone unkindly", d:"to laugh at someone or make jokes about them in an unkind way", h:"kicsúfol", x:"It's not nice to make fun of people.", q:"The other kids were _____ his old trainers."},
         {e:"break the news", m:"tell someone bad news", d:"to tell someone about something bad or important", h:"közli a (rossz) hírt", x:"The doctor broke the news to the family gently.", q:"The coach had to _____ to the players that the match was cancelled."},
-        {e:"rumour", m:"story that may not be true", d:"a story that people tell each other which may not be true", h:"pletyka, szóbeszéd", x:"There's a rumour that the school is closing.", q:"Don't believe that _____ – it isn't true!"}
+        {e:"rumour", m:"story that may not be true", d:"a story that people tell each other which may not be true", h:"pletyka, szóbeszéd", x:"There's a rumour that the school is closing.", q:"Don't believe that _____ – it isn't true!"},
+        {e:"introvert", m:"a quiet person who looks inward", d:"someone who is quiet and gets energy from being alone", h:"introvertált, befelé forduló", x:"As an introvert, I enjoy a quiet weekend with a good book.", q:"Big parties make her tired – she's a real _____."},
+        {e:"extrovert", m:"an outgoing, sociable person", d:"someone who is confident and gets energy from being with other people", h:"extrovertált, nyitott", x:"My brother is an extrovert who talks to everyone on the bus.", q:"An _____ usually loves meeting new people."},
+        {e:"quick-witted", m:"able to think and answer fast", d:"able to think quickly and give clever answers", h:"gyors észjárású", x:"The quick-witted student always had a funny answer ready.", q:"You need to be _____ to win a TV quiz show."},
+        {e:"observant", m:"good at noticing things", d:"good at noticing details that other people miss", h:"figyelmes, jó megfigyelő", x:"An observant passenger noticed the bag left on the train.", q:"Detectives have to be very _____."},
+        {e:"irritable", m:"easily annoyed", d:"getting angry or annoyed very easily", h:"ingerlékeny", x:"Our teacher gets irritable on Monday mornings.", q:"When I'm hungry, I become really _____."},
+        {e:"snobbish", m:"thinking you are better than others", d:"believing you are better than other people because of money or class", h:"sznob, beképzelt", x:"The snobbish guests complained about the cheap wine.", q:"She won't eat in a normal café – she's so _____."},
+        {e:"ancestor", a:["ancestors"], m:"a family member who lived long ago", d:"a person in your family who lived a long time before you", h:"ős", x:"My ancestors came to Hungary from Germany 200 years ago.", q:"I'd love to find out more about my _____."},
+        {e:"descendant", a:["descendants"], m:"a person born later in a family", d:"a person who is related to someone who lived long ago", h:"leszármazott", x:"The castle still belongs to the count's descendants.", q:"He's a _____ of a famous 19th-century writer."},
+        {e:"heritage", m:"a group's culture and traditions", d:"the traditions, buildings and culture that a country or group has had for a long time", h:"(kulturális) örökség", x:"Folk music is part of our national heritage.", q:"Hollókő is protected as part of the world's cultural _____."},
+        {e:"nuclear family", m:"parents and children only", d:"a family of two parents and their children", h:"szűk család", x:"Only our nuclear family went on holiday this year.", q:"A _____ is just the parents and their kids."},
+        {e:"socialite", m:"a person famous for going to parties", d:"a rich, well-known person who goes to many fashionable parties", h:"társasági ember, a társasági élet ismert alakja", x:"The magazine is full of photos of socialites on yachts.", q:"The _____ was at three different parties on the same night."},
+        {e:"judgmental", m:"quick to criticise others", d:"forming opinions about people too quickly, usually negative ones", h:"ítélkező", x:"Good friends listen to you without being judgmental.", q:"Don't be so _____ – you don't know why she was late."}
     ],
     phrasals: [
         { meaning: "to look after a child until it is an adult", q: "She was brought _____ by her grandparents in Szeged.", opts: ["up", "out", "on", "over"], ans: "up" },
@@ -1937,7 +1949,13 @@ database[6] = {
         { meaning: "to enjoy doing something", q: "She takes pleasure _____ helping others.", opts: ["in", "on", "at", "of"], ans: "in" },
         { meaning: "to register for an activity or course", q: "I've signed up _____ a drama course.", opts: ["for", "to", "at", "on"], ans: "for" },
         { meaning: "feeling great respect and admiration", q: "The young players were in awe _____ the famous coach.", opts: ["of", "at", "with", "by"], ans: "of" },
-        { meaning: "to obey someone or something", q: "Children should respect and listen _____ their parents.", opts: ["to", "at", "for", "on"], ans: "to" }
+        { meaning: "to obey someone or something", q: "Children should respect and listen _____ their parents.", opts: ["to", "at", "for", "on"], ans: "to" },
+        { meaning: "deep inside, in your real character", q: "He seems tough, but _____ heart he's very gentle.", opts: ["at", "in", "on", "by"], ans: "at" },
+        { meaning: "to help explain something", q: "The new research sheds light _____ how babies learn to talk.", opts: ["on", "in", "at", "for"], ans: "on" },
+        { meaning: "to think about something when you decide", q: "Please take my age _____ consideration.", opts: ["into", "in", "on", "under"], ans: "into" },
+        { meaning: "having power over a situation", q: "A good pilot stays in control _____ the plane in a storm.", opts: ["of", "on", "over", "with"], ans: "of" },
+        { meaning: "to communicate or do things with others", q: "Toddlers learn a lot when they interact _____ other children.", opts: ["with", "to", "at", "for"], ans: "with" },
+        { meaning: "the person everyone is looking at", q: "At her birthday party, my sister was the centre _____ attention.", opts: ["of", "for", "in", "on"], ans: "of" }
     ],
     grammarRules: [
         { title: "Defining Relative Clauses", desc: "Azonosító (szűkítő) mellékmondat: nélküle nem tudjuk, kiről/miről beszélünk. Nincs vessző! Személy: who / that; dolog: which / that. Ha a névmás a mellékmondat tárgya, elhagyható (The girl (who) I met…).", ex: "My cousin is the kind of person who never forgets a birthday. The present (that) my aunt sent me was a bit strange." },
