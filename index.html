@@ -2087,7 +2087,7 @@ database[7] = {
 };
 
 database[8] = {
-    t: "Module 8: Crime", i: "shield-alert", c: "u8",
+    t: "Module 8: Against the law", i: "shield-alert", c: "u8",
     words: [
         {e:"commit a crime", a:["committed a crime"], m:"do something illegal", d:"to do something that is against the law", h:"bűncselekményt követ el", x:"He had never committed a crime before.", q:"The police believe the young man _____ last night."},
         {e:"accomplice", m:"person who helps a criminal", d:"a person who helps someone commit a crime", h:"bűntárs", x:"The thief and his accomplice were arrested.", q:"The robber escaped with the help of an _____."},
@@ -2112,7 +2112,19 @@ database[8] = {
         {e:"humiliate", a:["humiliated"], m:"make someone feel stupid in public", d:"to make someone feel stupid or ashamed in front of others", h:"megaláz", x:"He was humiliated in front of the class.", q:"The cyberbully posted photos to _____ her."},
         {e:"bystander", m:"person who watches but isn't involved", d:"a person who is near an event but is not involved in it", h:"bámészkodó, szemlélő", x:"An innocent bystander was injured.", q:"No _____ tried to help the boy who was being bullied."},
         {e:"in broad daylight", m:"during the day when people can see", d:"during the day, when everyone can see", h:"fényes nappal", x:"The bank was robbed in broad daylight.", q:"Incredibly, the thieves stole the car _____."},
-        {e:"pay a fine", a:["paid a fine"], m:"pay money as a punishment", d:"to pay money as a punishment for breaking a law", h:"pénzbírságot fizet", x:"He had to pay a fine for parking illegally.", q:"The driver _____ of €200 for speeding."}
+        {e:"pay a fine", a:["paid a fine"], m:"pay money as a punishment", d:"to pay money as a punishment for breaking a law", h:"pénzbírságot fizet", x:"He had to pay a fine for parking illegally.", q:"The driver _____ of €200 for speeding."},
+        {e:"theft", m:"the crime of stealing", d:"the crime of stealing something", h:"lopás", x:"Phone theft is common on crowded trams.", q:"He was arrested for the _____ of two laptops."},
+        {e:"robber", m:"person who robs a bank or shop", d:"a person who steals from a bank, shop or person, often using violence", h:"rabló", x:"The robbers escaped in a black car.", q:"The bank _____ wore a mask so nobody could see his face."},
+        {e:"kidnapper", m:"person who takes someone by force", d:"a person who takes someone away by force and asks for money", h:"emberrabló", x:"The kidnappers asked for a million dollars.", q:"The police found the _____ hiding in an old farmhouse."},
+        {e:"vandalise", a:["vandalised"], m:"damage public property on purpose", d:"to damage buildings or other things on purpose", h:"(szándékosan) megrongál", x:"Someone vandalised the new playground.", q:"Somebody _____ the school toilets last weekend."},
+        {e:"evidence", m:"facts that prove something", d:"facts, objects or signs that show that something is true", h:"bizonyíték", x:"The camera footage was the most important evidence.", q:"Without any _____, the police had to let him go."},
+        {e:"signature", m:"your name written by you", d:"your name written in your own way, e.g. on a document", h:"aláírás", x:"The letter had no signature.", q:"The bank won't accept the form without your _____."},
+        {e:"autograph", m:"a famous person's signature for a fan", d:"the signature of a famous person, written for a fan", h:"autogram", x:"I have my favourite footballer's autograph on my shirt.", q:"After the concert, the fans waited for hours to get the singer's _____."},
+        {e:"cyberbully", m:"person who bullies online", d:"someone who is cruel and insulting to people on the internet", h:"internetes zaklató", x:"The school found out who the cyberbully was.", q:"A _____ sent her horrible messages every night."},
+        {e:"troll", m:"person who posts to upset people", d:"someone who posts messages online on purpose to upset other people", h:"(internetes) troll", x:"The best way to deal with a troll is to ignore them.", q:"Don't feed the _____ – just don't answer his comments."},
+        {e:"gang up on", a:["ganged up on"], m:"join together against someone", d:"to join together in a group to attack or criticise someone", h:"összefog valaki ellen", x:"It's unfair to gang up on one person.", q:"The older boys _____ him in the changing room."},
+        {e:"sympathise with", a:["sympathise with"], m:"feel sorry for someone", d:"to understand and feel sorry for someone's problems", h:"együttérez valakivel", x:"Everyone sympathised with the injured player.", q:"I _____ you – my parents are strict too."},
+        {e:"footage", m:"film recorded by a camera", d:"film of a particular event, e.g. from a security camera", h:"(film)felvétel", x:"The news showed footage of the storm.", q:"The CCTV _____ showed the thief's face clearly."}
     ],
     phrasals: [
         { meaning: "to enter a building illegally", q: "Someone broke _____ the school last night.", opts: ["into", "out", "up", "down"], ans: "into" },
@@ -2124,7 +2136,14 @@ database[8] = {
         { meaning: "to be tricked into believing something", q: "Many people fell _____ the fake lottery email.", opts: ["for", "into", "on", "over"], ans: "for" },
         { meaning: "to say someone has done something wrong", q: "He was accused _____ stealing the money.", opts: ["of", "for", "with", "about"], ans: "of" },
         { meaning: "to officially say in court that someone committed a crime", q: "She was charged _____ fraud.", opts: ["with", "of", "for", "by"], ans: "with" },
-        { meaning: "to give an official punishment in court", q: "He was sentenced _____ three years in prison.", opts: ["to", "for", "with", "on"], ans: "to" }
+        { meaning: "to give an official punishment in court", q: "He was sentenced _____ three years in prison.", opts: ["to", "for", "with", "on"], ans: "to" },
+        { meaning: "to explain something and remove doubts", q: "We need to clear _____ this misunderstanding before the match.", opts: ["up", "out", "off", "in"], ans: "up" },
+        { meaning: "to escape", q: "The burglars got _____ before the police arrived.", opts: ["away", "up", "off", "on"], ans: "away" },
+        { meaning: "to put someone in prison", q: "Dangerous criminals should be locked _____.", opts: ["up", "out", "in", "down"], ans: "up" },
+        { meaning: "to destroy something with an explosion", q: "In the action film, the hero blows _____ the villain's car.", opts: ["up", "out", "off", "away"], ans: "up" },
+        { meaning: "to discover information", q: "Did you find _____ who sent the anonymous message?", opts: ["out", "up", "off", "in"], ans: "out" },
+        { meaning: "to use something because nothing else works", q: "Some people resort _____ lying when they are in trouble.", opts: ["to", "at", "for", "on"], ans: "to" },
+        { meaning: "to support someone or something", q: "Good friends stand _____ for each other.", opts: ["up", "out", "by", "in"], ans: "up" }
     ],
     grammarRules: [
         { title: "Verb + -ing / Verb + to-infinitive", desc: "-ing áll: enjoy, avoid, mind, finish, suggest, keep, admit, deny, can't stand, practise után. To + V1 áll: want, decide, hope, promise, refuse, manage, agree, afford, tend, seem, offer után. Elöljárószó után mindig -ing: interested in doing, good at making.", ex: "She enjoys meeting new people. He refused to apologise." },
